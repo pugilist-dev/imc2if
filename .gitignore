@@ -128,3 +128,8 @@ reports/figures/
 
 # Images
 *.jpg
+
+# Large data files
+notebooks/data/PC/IF_pointcloud.csv
+*.csv
+notebooks/data/
