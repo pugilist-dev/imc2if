@@ -1,0 +1,43 @@
+[tool.poetry]
+name = "imc2if"
+version = "0.1.0"
+description = ""
+authors = ["Rajiv Mandya Nagaraju <mandyana@usc.edu>"]
+
+[tool.poetry.dependencies]
+python = "^3.11"
+flask = "*"
+requests = "*"
+python-dotenv = "*"
+loguru = "*"
+numpy = "*"
+csi_utils = { git = "git@github.com:CSI-Cancer/csi_utils.git", branch = "main" }
+csi_images = { git = "git@github.com:CSI-Cancer/csi_images.git", branch = "main" }
+csi_analysis = { git = "git@github.com:CSI-Cancer/csi_analysis.git", branch = "channel_classifier"}
+pillow = "*"
+imageio = "*"
+lazy-loader = "*"
+networkx = "*"
+pywavelets = "*"
+scipy = "*"
+tifffile = "*"
+scikit-image = "*"
+h5py = "*"
+pandas = "*"
+matplotlib = "*"
+pytest = "*"
+flake8 = "*"
+black = "*"
+mypy = "*"
+opencv-python = "*"
+scikit-learn = "*"
+torch = "*"
+torchvision = "*"
+torchaudio = "*"
+llvmlite = "^0.41.0"
+numba = "*"
+cellpose = "*"
+
+[tool.poetry.group.dev.dependencies]
+ipykernel = "^6.29.5"
+
